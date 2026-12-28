@@ -1,0 +1,9 @@
+{
+  "train_rows": 3272,
+  "test_rows": 819,
+  "cv_rmse_mean": 422182.34,
+  "cv_rmse_std": 337210.6,
+  "test_rmse": 225472.34,
+  "test_mae": 99613.58,
+  "test_r2": 0.6799
+}
